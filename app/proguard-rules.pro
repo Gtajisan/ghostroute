@@ -1,0 +1,3 @@
+-keepattributes SourceFile,LineNumberTable
+-keep class dev.ghostroute.app.core.** { *; }
+-dontwarn org.jetbrains.annotations.**

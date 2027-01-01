@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GhostRoute</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_connected">Tunnel active</string>
+    <string name="status_rotating">Rotating exit</string>
+</resources>
